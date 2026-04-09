@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Программа WSK-Tech 2026 — расписание мероприятий на три дня IT-форума и чемпионата WorldSkills.">
+  <title>Программа — WSK-Tech 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">WSK</div>
+        WSK-Tech 2026
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+      <label for="menu-toggle" class="menu-btn" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-desktop">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О проекте</a>
+        <a href="program.html" class="active">Программа</a>
+        <a href="championship.html">Чемпионат</a>
+        <a href="speakers.html">Спикеры</a>
+        <a href="partners.html">Партнёры</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <nav class="nav-mobile">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О проекте</a>
+        <a href="program.html" class="active">Программа</a>
+        <a href="championship.html">Чемпионат</a>
+        <a href="speakers.html">Спикеры</a>
+        <a href="partners.html">Партнёры</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="program-hero">
+      <div class="container">
+        <div class="hero-badge">Расписание</div>
+        <h1 class="section-title">Программа <span>форума</span></h1>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+          Три насыщенных дня мастер-классов, панельных дискуссий, соревнований и нетворкинга.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tabs-wrapper">
+          <!-- Radio Inputs (Hidden) -->
+          <input type="radio" name="tabs" id="tab1" class="tabs-input" checked>
+          <input type="radio" name="tabs" id="tab2" class="tabs-input">
+          <input type="radio" name="tabs" id="tab3" class="tabs-input">
+
+          <!-- Tab Navigation -->
+          <div class="tabs-nav">
+            <label for="tab1">
+              День 1
+              <span class="tab-date">12 мая, Вторник</span>
+            </label>
+            <label for="tab2">
+              День 2
+              <span class="tab-date">13 мая, Среда</span>
+            </label>
+            <label for="tab3">
+              День 3
+              <span class="tab-date">14 мая, Четверг</span>
+            </label>
+          </div>
+
+          <!-- Tab Content: Day 1 -->
+          <div class="tab-content" data-tab="1">
+            <div class="schedule-item">
+              <div class="schedule-time">09:00</div>
+              <div class="schedule-info">
+                <h4>Регистрация участников и приветственный кофе</h4>
+                <p>Сбор участников, получение бейджей и материалов форума.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">10:00</div>
+              <div class="schedule-info">
+                <h4>Торжественное открытие WSK-Tech 2026</h4>
+                <p>Приветственное слово организаторов, представление жюри и участников.</p>
+                <span class="tag">Пленарная сессия</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">11:00</div>
+              <div class="schedule-info">
+                <h4>Ключевой доклад: «Будущее IT-индустрии Казахстана»</h4>
+                <p>Обзор трендов, вызовов и возможностей развития технологического сектора.</p>
+                <span class="tag">Доклад</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">13:00</div>
+              <div class="schedule-info">
+                <h4>Обеденный перерыв</h4>
+                <p>Нетворкинг-сессия, выставка проектов партнёров.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">14:00</div>
+              <div class="schedule-info">
+                <h4>Начало чемпионата: Модуль 1</h4>
+                <p>Старт соревнований по всем 6 компетенциям. Выполнение первого модуля заданий.</p>
+                <span class="tag workshop">Чемпионат</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">17:00</div>
+              <div class="schedule-info">
+                <h4>Панельная дискуссия: «Навыки будущего в IT»</h4>
+                <p>Эксперты обсуждают актуальные требования рынка труда к IT-специалистам.</p>
+                <span class="tag">Панель</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">18:30</div>
+              <div class="schedule-info">
+                <h4>Завершение первого дня</h4>
+                <p>Подведение итогов дня, свободное общение.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Content: Day 2 -->
+          <div class="tab-content" data-tab="2">
+            <div class="schedule-item">
+              <div class="schedule-time">09:00</div>
+              <div class="schedule-info">
+                <h4>Утренняя регистрация</h4>
+                <p>Вход на площадку, кофе-брейк.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">09:30</div>
+              <div class="schedule-info">
+                <h4>Чемпионат: Модуль 2</h4>
+                <p>Продолжение соревнований. Усложнённые задания по компетенциям.</p>
+                <span class="tag workshop">Чемпионат</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">12:00</div>
+              <div class="schedule-info">
+                <h4>Мастер-класс: «Современные веб-технологии 2026»</h4>
+                <p>Практическое занятие по новейшим фреймворкам и стандартам веб-разработки.</p>
+                <span class="tag workshop">Мастер-класс</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">13:30</div>
+              <div class="schedule-info">
+                <h4>Обеденный перерыв</h4>
+                <p>Нетворкинг, посещение выставки.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">14:30</div>
+              <div class="schedule-info">
+                <h4>Мастер-класс: «Робототехника и IoT»</h4>
+                <p>Демонстрация и практическая работа с робототехническими комплексами.</p>
+                <span class="tag workshop">Мастер-класс</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">16:30</div>
+              <div class="schedule-info">
+                <h4>Чемпионат: Модуль 3</h4>
+                <p>Завершающий модуль соревнований. Финальные испытания.</p>
+                <span class="tag workshop">Чемпионат</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">18:00</div>
+              <div class="schedule-info">
+                <h4>Вечерний нетворкинг</h4>
+                <p>Неформальное общение участников, экспертов и представителей компаний.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Content: Day 3 -->
+          <div class="tab-content" data-tab="3">
+            <div class="schedule-item">
+              <div class="schedule-time">09:00</div>
+              <div class="schedule-info">
+                <h4>Чемпионат: Финальный модуль</h4>
+                <p>Завершающий этап соревнований. Защита проектов перед жюри.</p>
+                <span class="tag workshop">Чемпионат</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">11:00</div>
+              <div class="schedule-info">
+                <h4>Мастер-класс: «Карьера в IT: от стажёра до тимлида»</h4>
+                <p>Практические советы по построению карьеры в технологической индустрии.</p>
+                <span class="tag workshop">Мастер-класс</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">12:30</div>
+              <div class="schedule-info">
+                <h4>Панель: «Образование и бизнес — мост в будущее»</h4>
+                <p>Обсуждение взаимодействия образовательных учреждений с работодателями.</p>
+                <span class="tag">Панель</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">14:00</div>
+              <div class="schedule-info">
+                <h4>Обеденный перерыв</h4>
+                <p>Последний нетворкинг форума.</p>
+                <span class="tag networking">Нетворкинг</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">15:00</div>
+              <div class="schedule-info">
+                <h4>Подведение итогов чемпионата</h4>
+                <p>Объявление результатов, комментарии жюри, разбор лучших работ.</p>
+                <span class="tag">Пленарная сессия</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">16:00</div>
+              <div class="schedule-info">
+                <h4>Церемония награждения</h4>
+                <p>Вручение медалей, сертификатов и специальных призов победителям.</p>
+                <span class="tag">Церемония</span>
+              </div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-time">17:00</div>
+              <div class="schedule-info">
+                <h4>Закрытие WSK-Tech 2026</h4>
+                <p>Финальное слово организаторов, групповое фото, завершение форума.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><div class="logo-icon">WSK</div>WSK-Tech 2026</a>
+          <p>Масштабный IT-форум и региональный чемпионат WorldSkills в Алматы.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Навигация</h4>
+          <nav class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О проекте</a>
+            <a href="program.html">Программа</a>
+            <a href="championship.html">Чемпионат</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="footer-title">Участие</h4>
+          <nav class="footer-links">
+            <a href="speakers.html">Спикеры</a>
+            <a href="partners.html">Партнёры</a>
+            <a href="contacts.html">Регистрация</a>
+            <a href="contacts.html">Контакты</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="footer-title">Контакты</h4>
+          <nav class="footer-links">
+            <a href="mailto:info@wsktech2026.kz">info@wsktech2026.kz</a>
+            <a href="tel:+77271234567">+7 (727) 123-45-67</a>
+          </nav>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WSK-Tech. Все права защищены.</span>
+        <span>Организатор: НАО «Talap»</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
